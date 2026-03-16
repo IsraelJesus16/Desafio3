@@ -5,3 +5,12 @@ footer .container-fluid{
 #tab{
 	margin-top:4em;
 }
+h1{
+	color: red;
+	background-color: white;
+}
+h2 {
+    	color: red;
+	text-align: center;
+    	font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
